@@ -1,0 +1,4 @@
+$ mkdir -p /app/memory /app/frontend/src/contexts /app/frontend/src/components/layout /app/frontend/src/components/about /app/frontend/src/pages /app/frontend/src/pages/dashboard /app/frontend/src/data && ls /app/frontend/src/components/ui/ | head -30
+accordion.jsx alert-dialog.jsx alert.jsx aspect-ratio.jsx avatar.jsx badge.jsx breadcrumb.jsx button.jsx calendar.jsx card.jsx carousel.jsx checkbox.jsx collapsible.jsx command.jsx context-menu.jsx dialog.jsx drawer.jsx dropdown-menu.jsx form.jsx hover-card.jsx input-otp.jsx input.jsx label.jsx menubar.jsx navigation-menu.jsx pagination.jsx popover.jsx progress.jsx radio-group.jsx resizable.jsx Exit code: 0
+
+2. 

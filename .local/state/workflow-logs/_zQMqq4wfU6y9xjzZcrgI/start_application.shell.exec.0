@@ -1,0 +1,19 @@
+
+> chai-wala@0.1.0 start
+> DISABLE_ESLINT_PLUGIN=true react-scripts start
+
+[1G[0K[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Cannot find module 'ajv/dist/compile/codegen'
+Require stack:
+- /home/runner/workspace/node_modules/ajv-keywords/dist/definitions/typeof.js
+- /home/runner/workspace/node_modules/ajv-keywords/dist/keywords/typeof.js
+- /home/runner/workspace/node_modules/ajv-keywords/dist/keywords/index.js
+- /home/runner/workspace/node_modules/ajv-keywords/dist/index.js
+- /home/runner/workspace/node_modules/schema-utils/dist/validate.js
+- /home/runner/workspace/node_modules/schema-utils/dist/index.js
+- /home/runner/workspace/node_modules/webpack-dev-server/lib/Server.js
+- /home/runner/workspace/node_modules/react-scripts/scripts/start.js
+[1G[0K⠙[1G[0K
